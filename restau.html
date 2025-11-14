@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'ÉTERNITÉ : Restaurant d'Avant-Garde & Expérience Culinare Unique</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header-fixed">
+        <nav class="navbar">
+            <a href="#accueil" class="logo">L'ÉTERNITÉ</a>
+            <ul class="nav-links">
+                <li><a href="#concept">Le Concept</a></li>
+                <li><a href="#collections">Les Collections</a></li>
+                <li><a href="#les-secrets">Les Secrets</a></li>
+                <li><a href="#reservation" class="cta-nav">Réserver</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="accueil" class="hero-section full-screen">
+            <div class="hero-text-container">
+                <p class="pre-title">L'Art de Déguster</p>
+                <h1>L'ÉTERNITÉ</h1>
+                <p class="tagline">Où le temps s'arrête pour l'excellence.</p>
+                <a href="#reservation" class="cta-main">Initier l'Expérience</a>
+            </div>
+            </section>
+
+        <section id="concept" class="content-section dark-bg">
+            <h2 class="section-title">Le manifeste de l'Avant-Garde</h2>
+            <div class="intro-text">
+                <p>Né d'une alchimie entre [Nom du Chef] et l'architecture, L'ÉTERNITÉ est un espace de création. Nous ne servons pas de plats, nous présentons des **"Collections"** qui évoluent avec la lumière et les saisons.</p>
+            </div>
+            <div class="dizaine-grid">
+                <article class="concept-card">
+                    <h3>[1/10] Le Laboratoire</h3>
+                    <p>Notre cuisine est un laboratoire de recherche où les textures et les saveurs sont déconstruites et réinventées chaque matin par la brigade.</p>
+                </article>
+                <article class="concept-card">
+                    <h3>[2/10] L'Architecture</h3>
+                    <p>Une salle conçue par [Nom de l'Architecte] où la lumière naturelle sculpte l'espace. Le design minimaliste met l'accent sur l'assiette.</p>
+                </article>
+                <article class="concept-card">
+                    <h3>[3/10] L'Hyper-Local</h3>
+                    <p>Zéro produit à moins de 100km sans justification exceptionnelle. Nous honorons 7 micro-producteurs qui nous sont exclusivement dédiés.</p>
+                </article>
+            </div>
+        </section>
+        
+        <section id="collections" class="content-section light-bg">
+            <h2 class="section-title text-dark">Les Collections Saisonières</h2>
+            <p class="subtitle text-dark">Chaque Collection est une œuvre éphémère de 7 à 9 services.</p>
+            
+            <div class="menu-tab-container">
+                <button class="tab-button active" onclick="openCollection('automne')">Collection Automne</button>
+                <button class="tab-button" onclick="openCollection('heritage')">Héritage (Classiques)</button>
+            </div>
+            
+            <div id="automne" class="collection-content active-content">
+                <div class="collection-item">
+                    <h4>**ACTE I : L'Infusion de Cèpe**</h4>
+                    <p>Un bouillon clair réduit sur 48h, servi à la pipette sur une mousse d'air de persil.</p>
+                </div>
+                 <div class="collection-item">
+                    <h4>**ACTE V : Le Faisan Noir**</h4>
+                    <p>Cuit en croûte de sel d'Himalaya. Accompagné de sa sphère de myrtille amère et sa réduction de Porto 1960.</p>
+                </div>
+                <a href="#" class="cta-dark">Télécharger la Collection Complète (PDF)</a>
+            </div>
+            
+            <div id="heritage" class="collection-content hidden-content">
+                 <div class="collection-item">
+                    <h4>**Le Secret de l'Huître**</h4>
+                    <p>Notre classique intemporel : huître n°3 en gelée d'algues et sa perle de citron vert.</p>
+                </div>
+                 <div class="collection-item">
+                    <h4>**Dessert : La Terre et L'Or**</h4>
+                    <p>Chocolat noir 99% du Vénézuéla, poudre d'or comestible et terre de noisette torréfiée.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="les-secrets" class="content-section dark-bg">
+            <h2 class="section-title">Les Trésors de L'ÉTERNITÉ</h2>
+            <div class="secret-vault">
+                <div class="secret-item">[4/10] La Cave Verticale : 800 références sous verre et sécurité biométrique.</div>
+                <div class="secret-item">[5/10] L'Orfèvrerie : Couverts en argent massif gravés à la main pour chaque service.</div>
+                <div class="secret-item">[6/10] L'Eau Exotique : Sélection de 12 eaux minérales rares du monde (Islande, Fidji).</div>
+                <div class="secret-item">[7/10] Le Cérémonial du Sommelier : Service du vin par un Sommelier Meilleur Ouvrier de France.</div>
+                <div class="secret-item">[8/10] Le Salon d'Air : Une salle de détente en apesanteur pour l'après-dîner.</div>
+                <div class="secret-item">[9/10] La Bibliothèque des Saveurs : 500 ouvrages rares sur la cuisine et le vin.</div>
+                <div class="secret-item">[10/10] Le Digestif Oublié : Un armagnac datant de [Année Rare].</div>
+            </div>
+        </section>
+
+        <section id="reservation" class="content-section full-screen reservation-area">
+            <div class="reservation-box">
+                <h2 class="section-title">INITIER VOTRE RÉSERVATION</h2>
+                
+                <p class="reservation-warning">
+                    ⚠️ **Ceci est une demande de réservation.** Votre table sera confirmée uniquement après réception d'un e-mail de notre part.
+                </p>
+                
+                <form id="reservationForm" action="https://formspree.io/f/votre_code_formspree" method="POST">
+                    
+                    <div class="form-step step-1">
+                        <h3>Étape 1 : Le Moment</h3>
+                        <label for="date">Date souhaitée :</label>
+                        <input type="date" id="date" name="Date" required>
+                        
+                        <label for="guests">Nombre de Convives :</label>
+                        <input type="number" id="guests" name="Convives" min="1" max="6" required>
+                        
+                        <label for="menu">Collection envisagée :</label>
+                        <select id="menu" name="Collection">
+                            <option value="Automne">Collection Automne</option>
+                            <option value="Heritage">Héritage (Classiques)</option>
+                            <option value="Non-Decide">Non Décidé</option>
+                        </select>
+                        
+                        <button type="button" class="btn-step" onclick="goToStep(2)">Passer à l'Étape 2</button>
+                    </div>
+
+                    <div class="form-step step-2 hidden">
+                        <h3>Étape 2 : Votre Identité</h3>
+                        <label for="nom">Nom Complet :</label>
+                        <input type="text" id="nom" name="Nom" required>
+
+                        <label for="email">E-mail (confirmation) :</label>
+                        <input type="email" id="email" name="Email" required>
+                        
+                        <label for="notes">Requêtes (Allergies, Célébration) :</label>
+                        <textarea id="notes" name="Requêtes spéciales"></textarea>
+                        
+                        <div class="button-group">
+                            <button type="button" class="btn-step btn-back" onclick="goToStep(1)">Retour</button>
+                            <button type="submit" id="submitButton" class="cta-submit">Envoyer la Demande</button>
+                        </div>
+                    </div>
+                    
+                    <p id="confirmationMessage" class="hidden success-message"></p>
+                </form>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>L'ÉTERNITÉ - [Adresse de Prestige]</p>
+            <p>Ouvert du Mardi au Samedi, 19h30 à 23h00 | Tél : [Numéro]</p>
+            <div class="social-links">
+                <a href="#">Instagram</a> | <a href="#">Presses</a> | <a href="#">Politique de Confidentialité</a>
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
